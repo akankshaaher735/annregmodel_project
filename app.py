@@ -301,11 +301,11 @@ PAGE = r"""<!DOCTYPE html>
   --card-border: rgba(91,192,190,.16);
   --input-bg: rgba(8,14,36,.8);
   --shadow: 0 18px 50px rgba(0,0,0,.55);
-  --sky: linear-gradient(180deg, #0B132B 0%, #101a3b 60%, #070d1f 100%);
+  --sky: linear-gradient(180deg, #4BB8FA 0%, #101a3b 60%, #070d1f 100%);
   --road: #0a1124;
   --bg-grad: radial-gradient(900px 500px at 0% -10%, rgba(58,134,255,.22), transparent 60%),
              radial-gradient(800px 500px at 100% 0%, rgba(91,192,190,.14), transparent 60%),
-             linear-gradient(180deg, #070d1f, #0B132B);
+             linear-gradient(180deg, #070d1f, #4BB8FA);
   --danger: #ff8a80;
   --success: #5BC0BE;
 }
@@ -337,7 +337,7 @@ h1, h2, h3, .brand { font-family: "Rajdhani", "Inter", sans-serif; letter-spacin
 .menu-btn { display: none; background: none; border: 1px solid var(--card-border); border-radius: 10px; width: 40px; height: 40px; color: var(--text); cursor: pointer; place-items: center; }
 
 .theme-toggle { position: relative; width: 62px; height: 32px; border-radius: 999px; border: 1px solid var(--card-border); background: linear-gradient(135deg, #bfdbfe, #e0f2fe); cursor: pointer; padding: 0; flex-shrink: 0; }
-[data-theme="dark"] .theme-toggle { background: linear-gradient(135deg, #1C2541, #0B132B); }
+[data-theme="dark"] .theme-toggle { background: linear-gradient(135deg, #1C2541, #4BB8FA); }
 .theme-toggle .knob { position: absolute; top: 3px; left: 3px; width: 24px; height: 24px; border-radius: 50%; background: #f59e0b; color: #fff; display: grid; place-items: center; transition: transform .35s cubic-bezier(.68,-.3,.27,1.3), background .3s ease; box-shadow: 0 3px 8px rgba(0,0,0,.3); }
 [data-theme="dark"] .theme-toggle .knob { transform: translateX(30px); background: #5BC0BE; color: #0B132B; }
 .theme-toggle svg { width: 15px; height: 15px; }
