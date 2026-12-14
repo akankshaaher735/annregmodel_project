@@ -529,13 +529,26 @@ footer p + p { margin-top: 4px; }
       <stop offset="0" stop-color="#bfe9e8"/><stop offset="1" stop-color="#5BC0BE"/>
     </linearGradient>
     <symbol id="carSym" viewBox="0 0 320 112">
-      <path d="M14 82 L14 64 Q14 55 26 52 L74 45 L104 22 Q111 16 122 16 L198 16 Q211 16 220 25 L246 47 L292 54 Q308 57 308 70 L308 82 Z" fill="url(#bodyG)"/>
-      <path d="M112 27 L196 27 Q204 27 210 33 L230 49 L90 49 Z" fill="url(#glassG)" opacity=".92"/>
-      <path d="M154 27 L158 49" stroke="#0B132B" stroke-width="3" opacity=".55"/>
-      <rect x="296" y="60" width="14" height="8" rx="3" fill="#ffd966"/>
-      <rect x="10" y="62" width="9" height="8" rx="3" fill="#ff5d5d"/>
-      <path d="M26 82 L300 82" stroke="#0B132B" stroke-width="3" opacity=".5"/>
-      <rect x="168" y="58" width="16" height="3" rx="1.5" fill="#cfe4ff" opacity=".8"/>
+      <!-- BMW-style sedan: long hood, short deck, Hofmeister kink -->
+      <path d="M10 82 L10 68 Q10 60 20 58 L54 54 L88 30 Q96 23 108 23 L186 23 Q198 23 206 30 L232 49 L286 54 Q304 57 308 68 L308 82 Z" fill="url(#bodyG)"/>
+      <path d="M10 66 L52 62 L90 38 L200 38 L236 58 L300 62 L308 68 L308 74 L10 74 Z" fill="#ffffff" opacity=".07"/>
+      <path d="M108 33 L184 33 Q192 33 198 38 L216 50 L100 50 Q102 42 108 33 Z" fill="url(#glassG)" opacity=".93"/>
+      <path d="M108 33 Q99 41 98 50" fill="none" stroke="#0B132B" stroke-width="2.4" opacity=".6"/>
+      <path d="M150 33 L152 50" stroke="#0B132B" stroke-width="3" opacity=".55"/>
+      <path d="M14 76 L304 76" stroke="#0B132B" stroke-width="2.5" opacity=".45"/>
+      <path d="M62 60 L286 58" stroke="#cfe4ff" stroke-width="1.6" opacity=".45"/>
+      <rect x="164" y="56" width="14" height="3" rx="1.5" fill="#cfe4ff" opacity=".85"/>
+      <rect x="116" y="56" width="14" height="3" rx="1.5" fill="#cfe4ff" opacity=".85"/>
+      <path d="M284 56 L304 59 L306 64 L288 62 Z" fill="#ffe9a8"/>
+      <rect x="301" y="66" width="7" height="8" rx="2" fill="#0B132B" opacity=".75"/>
+      <rect x="9" y="60" width="9" height="7" rx="2" fill="#ff4d4d"/>
+      <path d="M12 58 L24 56" stroke="#0B132B" stroke-width="3" stroke-linecap="round" opacity=".5"/>
+      <g transform="translate(274 66)">
+        <circle r="6.2" fill="#0B132B"/>
+        <circle r="5" fill="#ffffff"/>
+        <path d="M0 0 L0 -5 A5 5 0 0 1 5 0 Z" fill="#3A86FF"/>
+        <path d="M0 0 L0 5 A5 5 0 0 1 -5 0 Z" fill="#3A86FF"/>
+      </g>
       <g>
         <circle cx="78" cy="84" r="23" fill="#0B132B"/>
         <g class="wheel-spin"><circle cx="78" cy="84" r="14" fill="#cbd5e1"/><path d="M78 72 V96 M66 84 H90 M69.5 75.5 L86.5 92.5 M86.5 75.5 L69.5 92.5" stroke="#1C2541" stroke-width="3" stroke-linecap="round"/></g>
