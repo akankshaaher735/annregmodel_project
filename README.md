@@ -1,4 +1,4 @@
-# 🚗 Car Price Predictor
+# Car price prediction using artificial neural network regression.
 
 A Machine Learning web application that predicts the estimated selling price of a car based on its specifications using an Artificial Neural Network (ANN).
 
