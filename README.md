@@ -2,8 +2,8 @@
 
 A Machine Learning web application that predicts the estimated selling price of a car based on its specifications using an Artificial Neural Network (ANN).
 
-# Live Demo Application:-
-https://annregmodel-project-2.onrender.com/
+## Live Demo
+[Try Car Price Predictor](https://annregmodel-project-2.onrender.com/)
 
 ## ✨ Features
 - Predicts estimated car selling prices.
@@ -54,6 +54,12 @@ The model accepts 7 input features:
 - Pandas
 - Scikit-learn
 - Flask
+
+## Deployment and evaluation
+
+The Flask app reads the saved Keras archive's weights using h5py and evaluates the Dense network with NumPy, without requiring TensorFlow during deployment. Category mappings for makes, models and fuel types include inferred values; these should be checked against the original training encoders.
+
+MAE is documented as the training metric, but no verified held-out MAE, RMSE or R² values are reported. Document the dataset, train/test split and metrics before comparing this model with alternatives.
 
 ## 🎯 Project Objective
 The main objective of this project is to estimate the selling price of a used car based on its specifications using deep learning techniques. It demonstrates how Artificial Neural Networks can be applied to real-world regression problems.
