@@ -2,6 +2,10 @@
 
 A Machine Learning web application that predicts the estimated selling price of a car based on its specifications using an Artificial Neural Network (ANN).
 
+## Application Preview
+
+![Live application interface](assets/application-preview.jpg)
+
 ## Live Demo
 [Try Car Price Predictor](https://annregmodel-project-2.onrender.com/)
 
